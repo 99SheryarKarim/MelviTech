@@ -1,0 +1,38 @@
+[
+ {
+  "n": 1,
+  "key": "circuit",
+  "name": "Circuit M",
+  "why": "A single unbroken line with connection nodes: engineering and automation as one flow."
+ },
+ {
+  "n": 2,
+  "key": "hex",
+  "name": "Hex Shield",
+  "why": "A solid hexagon badge: dependable, enterprise-ready cloud and infrastructure."
+ },
+ {
+  "n": 3,
+  "key": "neural",
+  "name": "Neural Network",
+  "why": "An M drawn as a small neural network: AI and agents at the core."
+ },
+ {
+  "n": 4,
+  "key": "fold",
+  "name": "Folded M",
+  "why": "Two folded planes that meet in the middle: two founders, one studio."
+ },
+ {
+  "n": 5,
+  "key": "code",
+  "name": "Code Brackets",
+  "why": "An M held inside code brackets: software engineering first."
+ },
+ {
+  "n": 6,
+  "key": "orbit",
+  "name": "Orbit",
+  "why": "An M with a satellite on a tilted orbit, echoing the 3D hero on the site."
+ }
+]
